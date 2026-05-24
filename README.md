@@ -1,7 +1,9 @@
 # -aplicacion_calculadora_JavaSwingOracle19c_- :.
 Aplicación Calculadora Java + Swing + Oracle 19c:
 
-<img width="643" height="361" alt="image" src="https://github.com/user-attachments/assets/c9961c4f-1473-45bb-afa5-8ab43dc6b1dd" />  
+<img width="643" height="361" alt="image" src="https://github.com/user-attachments/assets/c9961c4f-1473-45bb-afa5-8ab43dc6b1dd" />    
+
+<img width="2545" height="1078" alt="image" src="https://github.com/user-attachments/assets/fb78601f-aee5-4f30-a275-1b4caeea263a" />    
 
 ```
 Descripcion
